@@ -15,8 +15,8 @@
 ![Class of 2027](https://img.shields.io/badge/Class%20of-2027-1E3A5F?style=flat-square)
 ![Based in Bengaluru](https://img.shields.io/badge/Based%20in-Bengaluru%2C%20India-1E3A5F?style=flat-square)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=555555)](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555)](mailto:YOUR-EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=555555)](https://www.linkedin.com/in/shreyas-ravichandran)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555)](mailto:shreyasravichandran2005@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Shreyas--9900-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/Shreyas-9900)
 
 </div>
