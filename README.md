@@ -14,16 +14,6 @@
 
 I’m a Computer Science Engineering student interested in building reliable software systems, exploring distributed architectures and applying AI to practical problems. My project experience spans backend development, distributed systems, big data processing and machine learning.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-focus-dark.png"><img src="assets/h-focus-light.png" alt="Engineering Focus" width="100%"></picture>
-
-| Focus area | What I work with |
-| :--- | :--- |
-| **AI and computer vision** | PyTorch, Transformers, attention-based explainability |
-| **Distributed systems** | RAFT, Kafka, WebSockets |
-| **Backend engineering** | Node.js, Express, FastAPI |
-| **Big data processing** | Apache Spark, Pandas |
-| **Infrastructure and networking** | Linux, Docker, SMTP, DNS |
-
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.png"><img src="assets/h-projects-light.png" alt="Featured Projects" width="100%"></picture>
 
 <div align="center">
@@ -32,29 +22,35 @@ I’m a Computer Science Engineering student interested in building reliable sof
 <a href="https://github.com/Shreyas-9900/Real-Time-Server-Monitoring"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/server-monitoring-dark.png"><img src="assets/server-monitoring-light.png" alt="Real-time server monitoring pipeline with Kafka and Spark; my part is Consumer 2" width="410"></picture></a> <a href="https://github.com/Shreyas-9900/MissionDoc-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mission-doc-dark.png"><img src="assets/mission-doc-light.png" alt="Mission DOC: question answering over mission documents" width="410"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/shalom-harvest-dark.png"><img src="assets/shalom-harvest-light.png" alt="Shalom Harvest: full-stack e-commerce platform built with Next.js, PostgreSQL, Prisma, Clerk and Razorpay" width="824"></picture>
 
-<sub>Open a card to visit its repository. Shalom Harvest has no public repository.</sub>
+<sub>Open a card to visit its repository.</sub>
 
 </div>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-experience-dark.png"><img src="assets/h-experience-light.png" alt="Experience" width="100%"></picture>
+## Experience
 
-**🟠 Infrastructure & Technical Support Intern** · Kasplo
-- Exposure to email infrastructure: mail transfer agents, SMTP and DNS.
-- Exposure to email authentication and deliverability: SPF, DKIM and DMARC.
-- Exposure to infrastructure troubleshooting.
+### Infrastructure & Technical Operations Intern — Kasplo
+<sub>Email Infrastructure · MTA Systems · Networking</sub>
 
-**🟠 Def-Space Tech Intern, Generative AI Track** · Bharat Space Education Research Centre · Jun – Aug 2026
-- Built the MissionDoc AI retrieval-augmented generation prototype.
+- Analyzed **GreenArrow MTA architecture**, including message processing, queue management, SMTP transactions and outbound mail routing.
+- Studied **email deliverability** through Postmaster monitoring, bounce classifications, sender reputation and SMTP response codes.
+- Explored **email authentication** using SPF, DKIM and DMARC, alongside virtual MTAs, IP pools and domain-level routing policies.
+
+### AI Intern, Generative AI Track — Bharat Space Education Research Centre (BSERC)
+<sub>June – July 2026 · Related repository: <a href="https://github.com/Shreyas-9900/MissionDoc-AI">MissionDoc-AI</a></sub>
+
+- Contributed to MissionDoc, a document-based question-answering prototype built using **Retrieval-Augmented Generation (RAG)**.
+- Explored **document retrieval**, context-grounded response generation and LLM-based application workflows.
+- Worked with **prompt design and document-processing workflows** to support more relevant, context-aware responses.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-skills-dark.png"><img src="assets/h-skills-light.png" alt="Technical Skills" width="100%"></picture>
 
 | Area | Technologies |
 | :--- | :--- |
-| **Programming** | C++ · Python · Java · JavaScript · TypeScript |
-| **Backend and web** | Node.js · Express · FastAPI · Next.js · REST APIs |
-| **Databases** | MySQL · PostgreSQL · ChromaDB |
-| **Distributed and infra** | Apache Kafka · Apache Spark · Docker · Linux · Git · GitHub |
-| **AI and ML** | PyTorch · Machine Learning · Transformers · Explainable AI |
+| **Languages** | C++ · Python · HTML · CSS |
+| **Backend and web** | Node.js · REST APIs · MySql|
+| **Distributed and infra** | Apache Kafka · Hadoop · Apache Spark · Raft |
+| **AI and ML** | LLM Agents · RAG · GitHub Copilot |
+| **Software Development** | VS Code · Git · GitHub |
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-education-dark.png"><img src="assets/h-education-light.png" alt="Education and Certifications" width="100%"></picture>
 
